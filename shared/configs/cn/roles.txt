@@ -1,0 +1,84 @@
+{
+  "players": [
+    {
+      "name": "亚当",
+      "id": 1001,
+      "role": "女巫",
+      "character": "有勇有谋",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "贝拉",
+      "id": 1002,
+      "role": "预言家", 
+      "character": "独立思考",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "查尔斯",
+      "id": 1003,
+      "role": "狼人",
+      "character": "规矩型",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "达芬",
+      "id": 1004,
+      "role": "村民",
+      "character": "组织者",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "奕迅",
+      "id": 1005,
+      "role": "村民",
+      "character": "话痨",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "费欧娜",
+      "id": 1006,
+      "role": "狼人",
+      "character": "观察家", 
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "加布里",
+      "id": 1007,
+      "role": "村民",
+      "character": "腼腆型",
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    },
+    {
+      "name": "海伦",
+      "id": 1008,
+      "role": "村民",
+      "character": "互动达人", 
+      "actor": "us.amazon.nova-pro-v1:0",
+      "revisor": "us.amazon.nova-premier-v1:0",
+      "summary": "us.amazon.nova-micro-v1:0",
+      "status": 1
+    }
+  ]
+}

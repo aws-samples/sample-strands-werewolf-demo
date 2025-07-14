@@ -1,0 +1,4 @@
+{
+    "max_round": 10,
+    "reflect_treshhold": 4
+}

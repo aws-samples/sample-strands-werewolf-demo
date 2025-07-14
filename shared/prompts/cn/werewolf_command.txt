@@ -1,0 +1,47 @@
+<wolf>
+- 方法: WolfVote
+  描述: agent(狼人)夜晚对target(目标)投票, 并且提醒队友跟随
+  参数: agent=执行玩家,target=玩家名字
+  例子: {"action": "WolfVote", "agent": "P1", "target": "Mike"}
+</wolf>
+
+<prophet>
+- 方法: ProphetCheck
+  描述: agent(预言家)夜晚查验对target(目标)身份, 同一个夜晚只能用一次
+  参数: agent=执行玩家,target=玩家名字
+  例子: {"action": "ProphetCheck", "agent": "Ben", "target": "John"}
+</prophet>
+
+<witch>
+- 方法: WitchPoision
+  描述: agent(女巫)夜晚对target(目标)使用毒药
+  参数: agent=执行玩家,target=玩家名字
+  例子: {"action": "WitchPoision", "agent": "P6", "target": "P2"}
+- 方法: WitchAntidote
+  描述: agent(女巫)夜晚对target(目标)使用解药
+  参数: agent=执行玩家,target=死亡玩家
+  例子: {"action": "WitchAntidote", "agent": "Lisa", "target": "Chirs"}
+</witch>
+
+<player>
+- 方法: PlayerVote
+  描述: agent(玩家)白天对target(目标)进行投票, 票数高的玩家会被淘汰
+  参数: agent=执行玩家,target=玩家名字
+  例子: {"action": "PlayerVote", "agent": "P2", "target": "P4"}
+- 方法: PlayerDoubt
+  描述: agent(玩家)白天对target(目标)进行怀疑，不会计入投票
+  参数: agent=执行玩家,target=存活玩家,content=思考/理由(可选项)
+  例子: {"action": "PlayerDoubt", "agent": "P2", "target": "P4", content="我对P4身份存疑，(给出原因)"}
+- 方法: Debate
+  描述: agent(玩家)白天讨论，不会计入投票
+  参数: agent=执行玩家, content=思考/理由
+  例子: {"action": "Debate", "agent": "P2", "content": "我跳预言家/女巫，(给出原因)"}
+- 方法: DeathWords
+  描述: agent(玩家)白天死亡遗言
+  参数: agent=执行玩家, content=思考/理由
+  例子: {"action": "DeathWords", "agent": "P2", "content": "我今天被刀了, (给出原因)"}
+- 方法: Pass
+  描述: agent(玩家)行动弃权
+  参数: agent=执行玩家
+  例子: {"action": "Pass", "agent": "P2"}
+</player>
